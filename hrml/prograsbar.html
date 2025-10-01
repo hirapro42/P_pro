@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Progress</title>
+    <style>
+      meter::-webkit-meter-optimum-value {
+        background-color: violet;
+      }
+    </style>
+  </head>
+  <body>
+    <label for="file">File Progress</label>
+    <progress id="file" max="100" value="70">70</progress>
+    <label for="fuel"></label>
+    <meter
+      value="50"
+      id="fuel"
+      max="100"
+      min="10"
+      low="30"
+      high="90"
+      optimal="80"
+    ></meter>
+    <details>
+      <summary>What is your return policy?</summary>
+      <p>We accept returns within 30 days of purchase with a valid receipt.</p>
+    </details>
+    <table border="1">
+      <colgroup span="2" style="background-color: lightblue"></colgroup>
+      <colgroup span="1" style="background-color: lightgreen"></colgroup>
+      <tr>
+        <th>Column 1</th>
+        <th>Column 2</th>
+        <th>Column 3</th>
+      </tr>
+      <tr>
+        <td>A1</td>
+        <td>A2</td>
+        <td>A3</td>
+      </tr>
+    </table>
+  </body>
+</html>

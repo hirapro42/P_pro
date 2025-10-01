@@ -1,0 +1,16 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, sans-serif;
+}
+img{
+    max-width: 100%;
+}
+.container{
+    width: 80%;
+    margin: 50px auto;
+    padding: 20px;
+}

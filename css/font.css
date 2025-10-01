@@ -1,0 +1,19 @@
+body{
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+.hero{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px 20px;
+    background-image: url("landscape.jpg");
+    background-position: center;
+
+    /* background-size: 200px; */
+    /* background Gradiant */
+    background:linear-gradient(to bottom, lightblue,darkblue)
+}
